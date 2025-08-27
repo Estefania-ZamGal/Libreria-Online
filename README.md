@@ -3,13 +3,7 @@
 Proyecto realizado como trabajo obligatorio de **JavaScript Avanzado**.  
 Se trata de una página web de venta de libros online, con diferentes secciones dinámicas y validación de formularios.
 
-## 🚀 Demo
-👉 Puedes ver la web publicada en GitHub Pages aquí:  
-[https://TU_USUARIO.github.io/libreria-online/](https://TU_USUARIO.github.io/libreria-online/)
-
----
-
-## 📌 Características
+## Características
 
 ✅ **Página de inicio** que carga noticias y secciones dinámicas desde un archivo externo con **AJAX**.  
 ✅ **Catálogo de libros** con galería interactiva usando la librería **Lightbox2**.  
@@ -20,7 +14,7 @@ Se trata de una página web de venta de libros online, con diferentes secciones 
 
 ---
 
-## 📂 Estructura del proyecto
+## Estructura del proyecto
 
 
 estefania_zambrana_trabajoJAVASCRIPT/
@@ -45,7 +39,7 @@ estefania_zambrana_trabajoJAVASCRIPT/
 
 ---
 
-## 🛠️ Tecnologías usadas
+##  Tecnologías usadas
 - **HTML5** + **CSS3**
 - **JavaScript (ES6)**
 - Librería [Lightbox2](https://lokeshdhakar.com/projects/lightbox2/) para la galería
@@ -55,5 +49,5 @@ estefania_zambrana_trabajoJAVASCRIPT/
 
 ---
 
-## 👩‍💻 Autora
+##  Autora
 Trabajo realizado por **Estefanía Zambrana** para la asignatura **JavaScript Avanzado (2025)**.
