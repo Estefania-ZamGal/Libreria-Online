@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Contacto</title>
+    <link rel="icon" type="image/png" href="../images/favicon.jpg">
+    <link rel="stylesheet" href="../css/estilos.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+   
+</head>
+<body>
+    <header>
+        
+    <div class="logo">📚 Infinity Books</div>
+    <nav>
+        <a href="../index.html">Inicio</a>
+        <a href="productos.html">Catálogo</a>
+        <a href="presupuesto.html">Pedido</a>
+        <a href="contacto.html" class="active">Contacto</a>
+    </nav>
+
+    </header>
+    <main>
+        <section class="contacto-info">
+            <h2>¿Dónde estamos?</h2>
+            <p><strong>Dirección:</strong> Calle de los Lectores, 123, 28001, Madrid</p>
+            <p><strong>Teléfono:</strong> +34 900 123 456</p>
+            <p><strong>Email:</strong> contacto@infinitybooks.com</p>
+            <p><strong>Horario:</strong> Lunes a Viernes de 9:00 a 18:00</p>
+        </section>
+
+        <div id="mapa"></div>
+
+        <section class="formulario-contacto">
+            <h2>Envíanos un mensaje</h2>
+            <form id="formContacto">
+                <label>Nombre:
+                    <input type="text" id="nombre" maxlength="30" required>
+                </label>
+                <label>Email:
+                    <input type="email" id="email" required>
+                </label>
+                <label>Mensaje:
+                    <textarea id="mensaje" rows="5" minlength="10" required></textarea>
+                </label>
+                <button type="submit" disabled>Enviar</button>
+            </form>
+        </section>
+    </main>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script>
+        const ubicacionTienda = [40.4168, -3.7038]; // Madrid
+
+        const mapa = L.map('mapa').setView(ubicacionTienda, 13);
+        L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+            attribution: '&copy; OpenStreetMap'
+        }).addTo(mapa);
+
+        L.marker(ubicacionTienda).addTo(mapa)
+            .bindPopup('Nuestra Librería')
+            .openPopup();
+
+        if (navigator.geolocation) {
+            navigator.geolocation.getCurrentPosition(pos => {
+                const coordsUsuario = [pos.coords.latitude, pos.coords.longitude];
+                L.marker(coordsUsuario).addTo(mapa)
+                    .bindPopup('Tu ubicación').openPopup();
+                L.polyline([coordsUsuario, ubicacionTienda], {color: 'blue'}).addTo(mapa);
+            });
+        }
+
+        // Validación del formulario
+        const form = document.getElementById("formContacto");
+        const nombre = document.getElementById("nombre");
+        const email = document.getElementById("email");
+        const mensaje = document.getElementById("mensaje");
+        const submitBtn = form.querySelector("button");
+
+        function validarFormulario() {
+            const nombreValido = /^[A-Za-zÁÉÍÓÚáéíóúñÑ ]{1,30}$/.test(nombre.value);
+            const emailValido = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.value);
+            const mensajeValido = mensaje.value.trim().length >= 10;
+            submitBtn.disabled = !(nombreValido && emailValido && mensajeValido);
+        }
+
+        form.addEventListener("input", validarFormulario);
+
+        form.addEventListener("submit", (e) => {
+            e.preventDefault();
+            alert("¡Mensaje enviado correctamente!");
+            form.reset();
+            submitBtn.disabled = true;
+        });
+    </script>
+
+    <footer>
+    <p>Síguenos:
+        <a href="#"><img src="../images/icono-facebook.png" alt="Facebook"></a>
+        <a href="#"><img src="../images/icono-instagram.png" alt="Instagram"></a>
+        <a href="#"><img src="../images/icono-twitter.png" alt="Twitter"></a>
+
+    </p>
+    <p>© 2025 Infinity Books — Calle de los Lectores 123 — <a href="#">Aviso legal</a></p>
+</footer>
+
+</body>
+</html>

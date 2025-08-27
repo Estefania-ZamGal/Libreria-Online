@@ -1,0 +1,41 @@
+{
+  "novedades": [
+    {
+      "titulo": "Amanecer en la cosecha",
+      "texto": "¡Llega la increíble quinta entrega de la saga Los Juegos del Hambre!s",
+      "imagen": "images/producto1.jpg"
+    },
+    {
+      "titulo": "Balada de pájaros cantores y serpientes",
+      "texto": "La precuela de Los Juegos del Hambre.",
+      "imagen": "images/producto2.jpg"
+    }
+  ],
+  "masVendidos": [
+    {
+      "titulo": "Alas de Sangre",
+      "texto": "Éxito internacional de fantasía épica.",
+      "imagen": "images/producto3.jpg"
+    },
+    {
+      "titulo": "Circe",
+      "texto": "El mito griego reimaginado para el siglo XXI.",
+      "imagen": "images/producto6.jpg"
+    }
+  ],
+  "noticias": [
+    {
+      "titulo": "Premio Nacional de Literatura",
+      "texto": "Ana Pérez premiada por su novela 'Horizontes'.",
+      "imagen": "images/noticia1.jpg"
+    }
+  ],
+  "eventos": [
+    {
+      "titulo": "Firma de libros",
+      "texto": "Este sábado en nuestra librería de Madrid.",
+      "imagen": "images/evento1.png"
+    }
+  ]
+}
+

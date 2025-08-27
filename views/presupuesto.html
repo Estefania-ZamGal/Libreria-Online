@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Realizar Pedido</title>
+    <link rel="icon" type="image/png" href="../images/favicon.jpg">
+    <link rel="stylesheet" href="../css/estilos.css">
+    <script src="../js/presupuesto.js" defer></script>
+</head>
+<body>
+    <header>
+        
+    <div class="logo">📚 Infinity Books</div>
+    <nav>
+        <a href="../index.html">Inicio</a>
+        <a href="productos.html">Catálogo</a>
+        <a href="presupuesto.html" class="active">Pedido</a>
+        <a href="contacto.html">Contacto</a>
+    </nav>
+</header>
+    
+    <main>
+        <form id="formPedido">
+            <fieldset>
+                <legend>Datos del cliente</legend>
+                <label>Nombre: <input type="text" id="nombre" maxlength="15" required></label><br>
+                <label>Apellidos: <input type="text" id="apellidos" maxlength="40" required></label><br>
+                <label>Email: <input type="email" id="email" required></label><br>
+                <label>Teléfono: <input type="tel" id="telefono" maxlength="11" pattern="[0-9]{9,11}" required></label>
+                
+
+            </fieldset>
+
+            <fieldset>
+                <legend>Libros disponibles</legend>
+                <div class="libro">
+                    <label>"Amanecer en la cosecha" (12€): <input type="number" min="0" value="0" data-precio="12"></label>
+                </div>
+                <div class="libro">
+                    <label>"Balada de pájaros cantores y serpientes" (15€): <input type="number" min="0" value="0" data-precio="15"></label>
+                </div>
+                <div class="libro">
+                    <label>"Alas de Sangre" (18€): <input type="number" min="0" value="0" data-precio="18"></label>
+                </div>
+                <div class="libro">
+                    <label>"Alas de Hierro" (20€): <input type="number" min="0" value="0" data-precio="20"></label>
+                </div>
+                <div class="libro">
+                    <label>"Alas de Onix" (14€): <input type="number" min="0" value="0" data-precio="14"></label>
+                </div>
+                <div class="libro">
+                    <label>"Circe" (16€): <input type="number" min="0" value="0" data-precio="16"></label>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Extras</legend>
+                <label><input type="checkbox" class="extra" value="5"> Envío exprés (+5€)</label><br>
+                <label><input type="checkbox" class="extra" value="3"> Envolver para regalo (+3€)</label><br>
+            </fieldset>
+
+            <fieldset>
+                <legend>Resumen del pedido</legend>
+                <p>Total: <strong><span id="total">0€</span></strong></p>
+            </fieldset>
+
+            <label><input type="checkbox" id="condiciones"> Acepto las condiciones de privacidad</label><br>
+            <button type="submit" disabled>Realizar pedido</button>
+            <button type="reset">Resetear</button>
+        </form>
+    </main>
+
+    <footer>
+    <p>Síguenos:
+        <a href="#"><img src="../images/icono-facebook.png" alt="Facebook"></a>
+        <a href="#"><img src="../images/icono-instagram.png" alt="Instagram"></a>
+        <a href="#"><img src="../images/icono-twitter.png" alt="Twitter"></a>
+
+        
+    </p>
+    <p>© 2025 Infinity Books — Calle de los Lectores 123 — <a href="#">Aviso legal</a></p>
+ </footer>
+ </body>
+</html>
